@@ -1,0 +1,23 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Runtime data
+/storage/*
+!/storage/.gitkeep
+!/storage/logs/
+!/storage/logs/.gitkeep
+/public/uploads/*
+!/public/uploads/.gitkeep
+!/public/uploads/.htaccess
+!/public/uploads/shops/
+!/public/uploads/shops/.gitkeep
+
+# Environment
+.env
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
